@@ -90,7 +90,7 @@ function sidebar(): DefaultTheme.SidebarMulti {
 
 export const ruConfig: LocaleSpecificConfig<DefaultTheme.Config> = {
     title: "Трекер времени онлайн для браузера - Chrome, Edge и Firefox",
-    description: "Узнайте, сколько времени вы проводите на каждом сайте. Бесплатное open-source расширение для Chrome, Edge и Firefox. Без аккаунта, данные остаются на устройстве.",
+    description: "Трекер времени онлайн для браузера: сколько времени уходит на каждый сайт. Бесплатное open-source расширение для Chrome, Edge и Firefox. Без аккаунта.",
     themeConfig: {
         nav: nav(),
         sidebar: sidebar(),

@@ -82,7 +82,7 @@ function sidebar(): DefaultTheme.SidebarMulti {
 
 export const ukConfig: LocaleSpecificConfig<DefaultTheme.Config> = {
     title: "Трекер часу для браузера - Chrome, Edge та Firefox",
-    description: "Дізнайтеся, скільки часу ви проводите на кожному сайті. Безкоштовне open-source розширення для Chrome, Edge та Firefox. Без акаунта, дані залишаються на пристрої.",
+    description: "Трекер часу для браузера: скільки часу йде на кожен сайт. Безкоштовне open-source розширення для Chrome, Edge та Firefox. Без акаунта.",
     themeConfig: {
         nav: nav(),
         sidebar: sidebar(),
