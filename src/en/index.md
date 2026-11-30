@@ -28,3 +28,21 @@ features:
 
 <RatingModule title="Browser Ratings"/>
 <Testimonials />
+
+## Tracking time per site, not per browser
+
+Chrome remembers which pages you opened. It does not record how long each one stayed open. A Chrome usage tracker does that by timing the active tab, so an hour on Reddit and an hour in a code editor end up as two separate entries. The extension runs on its own; there is no timer to start.
+
+Edge and Firefox use the same data model, so a week split across two browsers produces one report. History from Web Activity Time Tracker or Webtime Tracker can be [imported instead of rebuilt](/en/blog/webtime-tracker-alternatives).
+
+## What the reports show
+
+Daily and weekly views break time down by domain, by date and by hour of the day. If a site takes forty minutes, the hour breakdown shows whether those minutes were spread across the morning or concentrated in one session.
+
+Limits apply to the same records. [Daily and per-visit caps](/en/guide/basic/limit) can be set for any domain, along with blocked time ranges, and they are enforced when the budget runs out rather than only reported afterwards.
+
+## Where to start
+
+[How to track time spent on websites](/en/blog/how-to-track-time-spent-on-websites) covers installation and the first report. If you are choosing between tools, the [Chrome time tracking extension roundup](/en/blog/best-time-tracking-chrome-extensions-2026) compares six of them. For the privacy question, [screen time tracking without an account](/en/blog/screen-time-tracker-without-account) covers what stays on the device.
+
+The extension is free, MIT licensed and about 1 MB. <a href="/en/install" target="_blank" rel="noopener">Install it</a> and the current site starts accumulating time from that moment.
