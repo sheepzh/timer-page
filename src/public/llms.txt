@@ -17,6 +17,7 @@
 - [Habit Reports](https://time-tracker-4-browser.app/en/guide/basic/analysis): Pie charts, period comparison, and per-site history built on the tracked data.
 - [Site Limits and Blocking](https://time-tracker-4-browser.app/en/guide/basic/limit): Daily limits, per-visit limits, forbidden hours and focus sessions, with optional verification to unlock.
 - [Data Sync](https://time-tracker-4-browser.app/en/guide/data): Export to JSON or CSV, and backup to your own GitHub Gist, Obsidian (via the Local REST API plugin) or a self-hosted WebDAV server. Backups run on demand or on a schedule you set.
+- [Move Your Webtime Tracker History Into Time Tracker](https://time-tracker-4-browser.app/en/migrate/webtime-tracker): Four-step migration of exported CSV or JSON data, with the conflict resolution options explained.
 
 ## Blog & Alternative Comparisons
 
@@ -25,6 +26,7 @@
 - [Chrome Has No Built-in Time Tracker: Use These Extensions Instead](https://time-tracker-4-browser.app/en/blog/does-chrome-have-built-in-time-tracker): Why Chrome has no per-website duration reporting, and which extensions fill that gap. Also available in [German](https://time-tracker-4-browser.app/de/blog/does-chrome-have-built-in-time-tracker), [Japanese](https://time-tracker-4-browser.app/ja/blog/does-chrome-have-built-in-time-tracker) and [Russian](https://time-tracker-4-browser.app/ru/blog/does-chrome-have-built-in-time-tracker).
 - [How to Limit Time on Websites in Chrome (YouTube, Any Site)](https://time-tracker-4-browser.app/en/blog/limit-time-on-youtube-websites): Daily limits, per-visit caps, and blocked time periods for any URL pattern. Also available in [German](https://time-tracker-4-browser.app/de/blog/limit-time-on-youtube-websites), [Japanese](https://time-tracker-4-browser.app/ja/blog/limit-time-on-youtube-websites) and [Russian](https://time-tracker-4-browser.app/ru/blog/limit-time-on-youtube-websites).
 - [Webtime Tracker Alternatives](https://time-tracker-4-browser.app/en/blog/webtime-tracker-alternatives): Comparison of free and cross-browser trackers, including data migration from Webtime Tracker. Also available in [German](https://time-tracker-4-browser.app/de/blog/webtime-tracker-alternatives) and [Russian](https://time-tracker-4-browser.app/ru/blog/webtime-tracker-alternatives).
+- [Limit Extension Alternatives](https://time-tracker-4-browser.app/en/blog/limit-alternatives): What the Limit extension does and does not cover, compared with daily limits, blocked periods, per-visit caps and unlock verification in one tool.
 - [Screen Time Tracker Without an Account](https://time-tracker-4-browser.app/en/blog/screen-time-tracker-without-account): Local-only options that do not upload browsing history. Also available in [German](https://time-tracker-4-browser.app/de/blog/screen-time-tracker-without-account) and [Russian](https://time-tracker-4-browser.app/ru/blog/screen-time-tracker-without-account).
 
 ## Localized Versions

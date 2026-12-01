@@ -33,7 +33,7 @@ features:
 
 Chrome remembers which pages you opened. It does not record how long each one stayed open. A Chrome usage tracker does that by timing the active tab, so an hour on Reddit and an hour in a code editor end up as two separate entries. The extension runs on its own; there is no timer to start.
 
-Edge and Firefox use the same data model, so a week split across two browsers produces one report. History from Web Activity Time Tracker or Webtime Tracker can be [imported instead of rebuilt](/en/blog/webtime-tracker-alternatives).
+Edge and Firefox use the same data model, so a week split across two browsers can be combined into one report through [backup and restore](/en/guide/data). History from Web Activity Time Tracker or Webtime Tracker can be [imported instead of rebuilt](/en/blog/webtime-tracker-alternatives), and the [migration walkthrough](/en/migrate/webtime-tracker) covers the export and import steps.
 
 ## What the reports show
 

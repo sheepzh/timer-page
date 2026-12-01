@@ -16,7 +16,12 @@ Guides and comparisons about tracking, analyzing and controlling your browsing t
 ## Comparisons
 
 - [Webtime Tracker Alternatives: Free, Cross-Browser, Import Your Data](/en/blog/webtime-tracker-alternatives) — including a direct data migration path
+- [Limit Extension Alternatives: Caps, Blocked Hours and the Report](/en/blog/limit-alternatives) — where a one-job limiter stops, and what covers the rest
 - [The Best Time Tracking Chrome Extensions in 2026](/en/blog/best-time-tracking-chrome-extensions-2026) — six tools compared on privacy, features and price
+
+## Migration
+
+- [Move Your Webtime Tracker History Into Time Tracker](/en/migrate/webtime-tracker) — keep the per-site history instead of starting from zero
 
 ## Privacy
 
