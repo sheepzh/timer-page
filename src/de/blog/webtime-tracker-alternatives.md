@@ -17,7 +17,7 @@ Unten ein Vergleich anhand der öffentlichen Store-Beschreibungen, danach eine E
 | Web Activity Time Tracker | Chrome | Ja, plus Pomodoro | Lokal | Ja |
 | StayFocusd | Chrome | Ja: Zeitbeschränkung | Lokal | Ja |
 | ActivityWatch | Desktop-App + Erweiterungen | Nein (Fokus auf Tracking/Analyse) | Lokal | Ja, Open Source |
-| Webtime Tracker | Chrome | Nein: Fokus auf Tracking/Statistik | Lokal | Ja |
+| Webtime Tracker | Chrome, dazu ein separates Firefox-Add-on | Nein: Fokus auf Tracking/Statistik | Lokal | Ja |
 
 Die Funktionshinweise basieren auf den öffentlichen Beschreibungen der Tools; aktuelle Details prüfe bitte in den jeweiligen Store-Einträgen.
 
@@ -27,7 +27,7 @@ Die Funktionshinweise basieren auf den öffentlichen Beschreibungen der Tools; a
 
 - **Volle Tracking-Analytik**: tägliche und historische Berichte pro Website, Wochenverläufe und Tageszeit-Verteilung (siehe [Analyse-Guide](/de/guide/basic/analysis))
 - **Wirksame Limits**: Tageslimits, Limits pro Besuch und „nicht erlaubt"-Zeitfenster für jedes URL-Muster ([so funktioniert es](/de/blog/limit-time-on-youtube-websites))
-- **Drei Browser statt einem**: Chrome, Edge und Firefox — wichtig, wenn du zwischen Arbeits- und Privatbrowser wechselst
+- **Chrome, Edge und Firefox aus einem Projekt**: Webtime Tracker liefert eine Chrome-Extension und ein separates Firefox-Add-on, aber keinen eigenen Edge-Build
 - **Nur lokal und quelloffen**: MIT-lizenziert, alles liegt im lokalen Speicher deines Browsers, null Konten
 - **Direkter Import aus Webtime Tracker**: deine Historie kommt mit, siehe unten
 
