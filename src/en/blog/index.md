@@ -12,6 +12,8 @@ Guides and comparisons about tracking, analyzing and controlling your browsing t
 - [How to Track Time Spent on Websites in Chrome, Edge and Firefox](/en/blog/how-to-track-time-spent-on-websites) — set up automatic, local-only tracking step by step
 - [Chrome Has No Built-in Time Tracker: Use These Extensions Instead](/en/blog/does-chrome-have-built-in-time-tracker) — what Chrome and your OS do report, and the gap an extension fills
 - [How to Limit Time on Websites in Chrome (YouTube, Any Site)](/en/blog/limit-time-on-youtube-websites) — daily limits, per-visit caps and blocked hours for any site
+- [Website Blocker for Chrome: Block Distracting Sites Free](/en/blog/website-blocker-chrome) — allow-only mode, blocked hours and unlock verification that holds
+- [Pomodoro Timer Extension for Chrome, Edge and Firefox](/en/blog/pomodoro-timer-extension) — focus and break cycles that keep distracting sites closed
 
 ## Comparisons
 

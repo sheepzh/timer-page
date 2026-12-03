@@ -1,6 +1,6 @@
 ---
 title: "Browser Time Tracker FAQ: Limits, Privacy and Migration"
-description: How to see your time per website, whether Chrome can limit site time, how to stop a YouTube evening, and how to bring your history from another tracker.
+description: How to see your time per website, block a site outright, run a Pomodoro session, limit a YouTube evening, and bring your history from another tracker.
 faq:
     - q: How do I see how much time I spend on each website?
       a: Install the extension and it records time per website on its own, second by second, with no timer to start. Open the dashboard for today's totals, then switch to the report pages for per-site history, weekly trends and time-of-day distribution.
@@ -8,6 +8,10 @@ faq:
       a: No. Chrome History records that a visit happened and when it started, not how long you stayed. Google My Activity logs browsing through your Google account and stores it in the cloud, and it still gives no clean per-website duration. An extension that runs inside the browser is the only way to get site-level time.
     - q: Can Chrome limit how long I spend on a website?
       a: Chrome has no built-in site time limit. This extension adds four kinds of rule for any URL pattern — a daily or weekly cap, a cap per single visit, blocked hours, and a focus session that keeps chosen sites closed while it runs.
+    - q: Can I block a website completely, without a time limit?
+      a: Yes. The filter policy has two modes. Block keeps every site reachable except the ones you list, while Allow only makes just the listed sites reachable and blocks everything else. Blocked periods cover the hours you choose, and the strict unlock level keeps a site covered until the next day once its daily limit is hit.
+    - q: Does it include a Pomodoro timer?
+      a: Yes, with two focus methods. Pomodoro runs timed work/break cycles from a Focus Time and a Break Time you set, and Deep Focus runs one uninterrupted stretch. While a session runs, sites covered by your rules stay blocked, and a notification marks the start of the break and the return to work.
     - q: How do I stop YouTube from taking my whole evening?
       a: Give YouTube a daily budget, then add a per-visit cap so one video cannot turn into two hours, and block the hours you want back. When the budget runs out the page is covered until the next day. You can require a password, a custom question or a two-factor code to unlock it, so skipping the rule takes a deliberate act.
     - q: Is there a time tracker that works without an account?
@@ -45,6 +49,14 @@ No. Chrome History records that a visit happened and when it started, not how lo
 ## Can Chrome limit how long I spend on a website?
 
 Chrome has no built-in site time limit. This extension adds four kinds of rule for any URL pattern — a daily or weekly cap, a cap per single visit, blocked hours, and a focus session that keeps chosen sites closed while it runs. See [Set Website Time Limits](/en/guide/basic/limit) for the walkthrough.
+
+## Can I block a website completely, without a time limit?
+
+Yes. The filter policy has two modes. Block keeps every site reachable except the ones you list, while Allow only makes just the listed sites reachable and blocks everything else. Blocked periods cover the hours you choose, and the strict unlock level keeps a site covered until the next day once its daily limit is hit. [Website Blocker for Chrome](/en/blog/website-blocker-chrome) walks through the setup and the unlock levels.
+
+## Does it include a Pomodoro timer?
+
+Yes, with two focus methods. Pomodoro runs timed work/break cycles from a Focus Time and a Break Time you set, and Deep Focus runs one uninterrupted stretch. While a session runs, sites covered by your rules stay blocked, and a notification marks the start of the break and the return to work. The [Pomodoro timer guide](/en/blog/pomodoro-timer-extension) has the settings and a starter routine.
 
 ## How do I stop YouTube from taking my whole evening?
 

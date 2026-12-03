@@ -1,9 +1,9 @@
 ---
-title: Zeit auf YouTube und anderen Websites begrenzen
-description: Tageslimit für YouTube, Reddit, soziale Medien oder jede beliebige Website in Chrome, Edge und Firefox festlegen. Kostenloser Open-Source-Zeitbegrenzer mit Limits pro Besuch und gesperrten Zeitfenstern.
+title: YouTube Zeitlimit einstellen - Websites in Chrome begrenzen
+description: "YouTube Zeitlimit einstellen: Tageslimit für YouTube, Reddit, soziale Medien oder jede beliebige Website in Chrome, Edge und Firefox. Kostenloser Open-Source-Zeitbegrenzer mit Limits pro Besuch und gesperrten Zeitfenstern."
 ---
 
-# Zeit auf YouTube und anderen Websites begrenzen
+# YouTube Zeitlimit einstellen und andere Websites begrenzen
 
 „Ich schaue nur ein Video" — und der Abend ist weg: Die Autoplay-Schleife liefert das nächste Video, und Willenskraft um 23 Uhr verliert meistens. Eine Regel, die dein Browser durchsetzt, hält besser durch.
 
@@ -60,3 +60,4 @@ Fang mit einer Regel für die Website an, die dir die meiste Zeit kostet; der Re
 ## Weiterlesen
 
 - [Zeit auf Websites messen in Chrome, Edge und Firefox](/de/blog/how-to-track-time-spent-on-websites)
+- [Websites blockieren in Chrome, Edge und Firefox](/de/blog/website-blocker-chrome)

@@ -1,6 +1,6 @@
 # Time Tracker - Web Habit Builder
 
-> Time Tracker - Web Habit Builder is an open-source browser extension (MIT license) for Chrome, Firefox and Edge. It records time spent on websites automatically, generates habit reports from that data, and supports daily limits, per-visit limits, blocked hours and focus sessions for any URL pattern. All data is stored locally in the browser; the extension does not require an account and does not send data to its developers. Store ratings as of November 2026: 4.9 stars from 150+ reviews on the Chrome Web Store, 4.9 from 130+ reviews on Firefox Add-ons and 4.9 from 110+ reviews on Edge Add-ons, with 10,000 users reported on the Chrome listing.
+> Time Tracker - Web Habit Builder is an open-source browser extension (MIT license) for Chrome, Firefox and Edge. It records time spent on websites automatically, generates habit reports from that data, and supports daily limits, per-visit limits, blocked hours and focus sessions for any URL pattern. A filter policy can block listed sites outright or allow only listed sites, and the built-in Focus & Pomodoro modes run deep-focus stretches or timed work/break cycles while restricted sites stay blocked. All data is stored locally in the browser; the extension does not require an account and does not send data to its developers. Store ratings as of November 2026: 4.9 stars from 150+ reviews on the Chrome Web Store, 4.9 from 130+ reviews on Firefox Add-ons and 4.9 from 110+ reviews on Edge Add-ons, with 10,000 users reported on the Chrome listing.
 
 ## Quick Links
 
@@ -8,7 +8,7 @@
 - [About](https://time-tracker-4-browser.app/en/about): What the extension does, its MIT open-source and local-only privacy model, the source repositories, and who maintains it.
 - [Install](https://time-tracker-4-browser.app/en/install): Store links for the Chrome Web Store, Firefox Add-ons and Edge Add-ons.
 - [Get Started](https://time-tracker-4-browser.app/en/guide/start): Setup guide: install the extension, pin the icon, and read the tracked data.
-- [FAQ](https://time-tracker-4-browser.app/en/faq): How to see your time per website, whether Chrome can limit site time on its own, how to stop a YouTube evening, plus privacy, browser support, cross-device sync and migrating data from other trackers. Also available in [Russian](https://time-tracker-4-browser.app/ru/faq), [Simplified Chinese](https://time-tracker-4-browser.app/zh_CN/faq) and [Traditional Chinese](https://time-tracker-4-browser.app/zh_TW/faq).
+- [FAQ](https://time-tracker-4-browser.app/en/faq): How to see your time per website, whether Chrome can limit site time on its own, how to block a site outright without a time limit, whether a Pomodoro timer is built in, how to stop a YouTube evening, plus privacy, browser support, cross-device sync and migrating data from other trackers. Also available in [Russian](https://time-tracker-4-browser.app/ru/faq), [Simplified Chinese](https://time-tracker-4-browser.app/zh_CN/faq) and [Traditional Chinese](https://time-tracker-4-browser.app/zh_TW/faq).
 - [Privacy Policy](https://time-tracker-4-browser.app/en/privacy): What data is collected, where it is stored, and why nothing leaves the browser.
 
 ## Guide
@@ -25,6 +25,8 @@
 - [How to Track Time Spent on Websites in Chrome, Edge and Firefox](https://time-tracker-4-browser.app/en/blog/how-to-track-time-spent-on-websites): Step-by-step guide to automatic, local-only website time tracking. Also available in [German](https://time-tracker-4-browser.app/de/blog/how-to-track-time-spent-on-websites), [Japanese](https://time-tracker-4-browser.app/ja/blog/how-to-track-time-spent-on-websites) and [Russian](https://time-tracker-4-browser.app/ru/blog/how-to-track-time-spent-on-websites).
 - [Chrome Has No Built-in Time Tracker: Use These Extensions Instead](https://time-tracker-4-browser.app/en/blog/does-chrome-have-built-in-time-tracker): Why Chrome has no per-website duration reporting, and which extensions fill that gap. Also available in [German](https://time-tracker-4-browser.app/de/blog/does-chrome-have-built-in-time-tracker), [Japanese](https://time-tracker-4-browser.app/ja/blog/does-chrome-have-built-in-time-tracker) and [Russian](https://time-tracker-4-browser.app/ru/blog/does-chrome-have-built-in-time-tracker).
 - [How to Limit Time on Websites in Chrome (YouTube, Any Site)](https://time-tracker-4-browser.app/en/blog/limit-time-on-youtube-websites): Daily limits, per-visit caps, and blocked time periods for any URL pattern. Also available in [German](https://time-tracker-4-browser.app/de/blog/limit-time-on-youtube-websites), [Japanese](https://time-tracker-4-browser.app/ja/blog/limit-time-on-youtube-websites) and [Russian](https://time-tracker-4-browser.app/ru/blog/limit-time-on-youtube-websites).
+- [Website Blocker for Chrome: Block Distracting Sites Free](https://time-tracker-4-browser.app/en/blog/website-blocker-chrome): Blocking sites without a time limit, the Block and Allow only filter policies, blocked periods, and the unlock levels from direct unlock to no unlocking until the next day. Also available in [German](https://time-tracker-4-browser.app/de/blog/website-blocker-chrome), [French](https://time-tracker-4-browser.app/fr/blog/website-blocker-chrome), [Spanish](https://time-tracker-4-browser.app/es/blog/website-blocker-chrome) and [Portuguese](https://time-tracker-4-browser.app/pt_PT/blog/website-blocker-chrome).
+- [Pomodoro Timer Extension for Chrome, Edge and Firefox](https://time-tracker-4-browser.app/en/blog/pomodoro-timer-extension): Pomodoro work/break cycles and Deep Focus sessions inside the browser, with restricted sites held closed while a session runs and per-site reports afterwards.
 - [Webtime Tracker Alternatives](https://time-tracker-4-browser.app/en/blog/webtime-tracker-alternatives): Comparison of free and cross-browser trackers, including data migration from Webtime Tracker. Also available in [German](https://time-tracker-4-browser.app/de/blog/webtime-tracker-alternatives) and [Russian](https://time-tracker-4-browser.app/ru/blog/webtime-tracker-alternatives).
 - [Limit Extension Alternatives](https://time-tracker-4-browser.app/en/blog/limit-alternatives): What the Limit extension does and does not cover, compared with daily limits, blocked periods, per-visit caps and unlock verification in one tool.
 - [Screen Time Tracker Without an Account](https://time-tracker-4-browser.app/en/blog/screen-time-tracker-without-account): Local-only options that do not upload browsing history. Also available in [German](https://time-tracker-4-browser.app/de/blog/screen-time-tracker-without-account) and [Russian](https://time-tracker-4-browser.app/ru/blog/screen-time-tracker-without-account).
@@ -34,12 +36,12 @@
 - [English](https://time-tracker-4-browser.app/en/): Default language
 - [Simplified Chinese (简体中文)](https://time-tracker-4-browser.app/zh_CN/): 核心功能指南、本地隐私架构与番茄钟专注模式说明
 - [Traditional Chinese (正體中文)](https://time-tracker-4-browser.app/zh_TW/): 正體中文語系說明頁面
-- [German (Deutsch)](https://time-tracker-4-browser.app/de/): Localized guide
-- [French (Français)](https://time-tracker-4-browser.app/fr/): Localized guide
-- [Spanish (Español)](https://time-tracker-4-browser.app/es/): Localized guide
-- [Portuguese (Português)](https://time-tracker-4-browser.app/pt_PT/): Localized guide
+- [German (Deutsch)](https://time-tracker-4-browser.app/de/): Localized guide and six localized blog posts
+- [French (Français)](https://time-tracker-4-browser.app/fr/): Localized guide and one localized blog post on blocking sites
+- [Spanish (Español)](https://time-tracker-4-browser.app/es/): Localized guide and one localized blog post on blocking sites
+- [Portuguese (Português)](https://time-tracker-4-browser.app/pt_PT/): Localized guide and one localized blog post on blocking sites
 - [Japanese (日本語)](https://time-tracker-4-browser.app/ja/): Localized guide and three localized blog posts
-- [Russian (Русский)](https://time-tracker-4-browser.app/ru/): Localized guide
+- [Russian (Русский)](https://time-tracker-4-browser.app/ru/): Localized guide and five localized blog posts
 - [Ukrainian (Українська)](https://time-tracker-4-browser.app/uk/): Localized guide
 
 ## Source Code & Open Source Community

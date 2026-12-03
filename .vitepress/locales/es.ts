@@ -11,6 +11,10 @@ function nav(): DefaultTheme.NavItem[] {
             link: "/es/guide/start",
         },
         {
+            text: "Blog",
+            link: "/es/blog"
+        },
+        {
             text: "Acerca de",
             items: [
                 {
@@ -81,8 +85,8 @@ function sidebar(): DefaultTheme.SidebarMulti {
 }
 
 export const esConfig: LocaleSpecificConfig<DefaultTheme.Config> = {
-    title: "Rastreador de tiempo web - Extensión para Chrome y Edge",
-    description: "Mira cuánto tiempo pasas en cada sitio web. Extensión gratuita de código abierto para Chrome, Edge y Firefox. Sin cuenta, datos solo en tu dispositivo.",
+    title: "Bloquear sitios web - Extensión para Chrome, Edge y Firefox",
+    description: "Bloquea y limita las webs que te distraen en Chrome, Edge y Firefox. Extensión gratuita y de código abierto, sin cuenta y con los datos solo en tu dispositivo.",
     themeConfig: {
         nav: nav(),
         sidebar: sidebar(),

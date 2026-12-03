@@ -76,4 +76,5 @@ Start with one rule for the site that costs you the most time; the rest can wait
 ## Related reading
 
 - [How to Track Time Spent on Websites in Chrome, Edge and Firefox](/en/blog/how-to-track-time-spent-on-websites)
+- [Website Blocker for Chrome: Block Distracting Sites Free](/en/blog/website-blocker-chrome)
 - [The Best Time Tracking Chrome Extensions in 2026](/en/blog/best-time-tracking-chrome-extensions-2026)

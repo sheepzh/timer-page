@@ -1,11 +1,11 @@
 ---
 # https://vitepress.dev/reference/default-theme-home-page
 layout: home
-title: Zeiterfassung für Websites - Chrome, Edge & Firefox
+title: Zeit auf Websites messen - Chrome, Edge & Firefox
 titleTemplate: false
 
 hero:
-    name: 'Zeiterfassung für Browser'
+    name: 'Zeit auf Websites messen'
     text: Sieh, wohin deine Zeit im Browser verschwindet
     tagline: Kostenlos und Open Source. Ohne Konto, die Daten bleiben auf deinem Gerät. Chrome, Edge und Firefox.
     actions:

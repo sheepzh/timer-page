@@ -1,12 +1,12 @@
 ---
 # https://vitepress.dev/reference/default-theme-home-page
 layout: home
-title: Rastreador de tiempo web para Chrome, Edge y Firefox
+title: Bloquear sitios web en Chrome, Edge y Firefox
 titleTemplate: false
 
 hero:
-    name: 'Rastreador de Tiempo para Navegador'
-    text: Mira a dónde se va tu tiempo de navegación
+    name: 'Bloquear sitios web'
+    text: Limita y bloquea las webs que te distraen
     tagline: Gratuita y de código abierto. Sin cuenta, los datos se quedan en tu dispositivo. Chrome, Edge y Firefox.
     actions:
         - theme: brand

@@ -3,8 +3,8 @@
 layout: home
 
 hero:
-    name: 'Rastreador de Tempo para Navegador'
-    text: Veja para onde vai o seu tempo de navegação
+    name: 'Bloquear sites no navegador'
+    text: Bloqueie os sites que o distraem
     tagline: Gratuita e open-source. Sem conta, os dados ficam apenas no seu dispositivo. Chrome, Edge e Firefox.
     actions:
         - theme: brand

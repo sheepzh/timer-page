@@ -79,5 +79,6 @@ Limit's listing does not describe an export, so switching means rebuilding rules
 
 - [Webtime Tracker Alternatives with Data Import](/en/blog/webtime-tracker-alternatives)
 - [How to Limit Time on Websites in Chrome (YouTube, Any Site)](/en/blog/limit-time-on-youtube-websites)
+- [Website Blocker for Chrome: Block Distracting Sites Free](/en/blog/website-blocker-chrome)
 - [Move Your Webtime Tracker History Over](/en/migrate/webtime-tracker)
 - [FAQ](/en/faq)

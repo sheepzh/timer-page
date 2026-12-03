@@ -85,7 +85,7 @@ function sidebar(): DefaultTheme.SidebarMulti {
 }
 
 export const deConfig: LocaleSpecificConfig<DefaultTheme.Config> = {
-    title: "Zeiterfassung für Browser - Chrome, Edge & Firefox",
+    title: "Zeit auf Websites messen - Chrome, Edge & Firefox",
     description: "Sieh, wie viel Zeit du auf jeder Website verbringst. Kostenlose Open-Source-Erweiterung für Chrome, Edge und Firefox. Ohne Konto, Daten bleiben lokal.",
     themeConfig: {
         nav: nav(),

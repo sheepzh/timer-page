@@ -11,7 +11,8 @@ Anleitungen und Vergleiche rund um die Zeit auf Websites.
 
 - [Zeit auf Websites messen in Chrome, Edge und Firefox](/de/blog/how-to-track-time-spent-on-websites) — automatisches, lokales Tracking Schritt für Schritt einrichten
 - [Chrome hat keinen integrierten Zeit-Tracker: diese Erweiterungen helfen](/de/blog/does-chrome-have-built-in-time-tracker) — was Chrome und dein Betriebssystem wirklich zeigen, und welche Lücke eine Erweiterung füllt
-- [Zeit auf YouTube und anderen Websites begrenzen](/de/blog/limit-time-on-youtube-websites) — Tageslimits, Limits pro Besuch und gesperrte Stunden
+- [YouTube Zeitlimit einstellen und andere Websites begrenzen](/de/blog/limit-time-on-youtube-websites) — Tageslimits, Limits pro Besuch und gesperrte Stunden
+- [Websites blockieren in Chrome, Edge und Firefox](/de/blog/website-blocker-chrome) — Filtereinstellung, gesperrte Zeitfenster und eine Sperre, die sich nicht mit einem Klick aufheben lässt
 
 ## Vergleiche
 

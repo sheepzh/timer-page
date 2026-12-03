@@ -55,4 +55,5 @@ Das war die ganze Einrichtung. Auf der <a href="/de/install" target="_blank" rel
 ## Weiterlesen
 
 - [Chrome hat keinen integrierten Zeit-Tracker: diese Erweiterungen helfen](/de/blog/does-chrome-have-built-in-time-tracker)
-- [Zeit auf YouTube und anderen Websites begrenzen](/de/blog/limit-time-on-youtube-websites)
+- [YouTube Zeitlimit einstellen und andere Websites begrenzen](/de/blog/limit-time-on-youtube-websites)
+- [Websites blockieren in Chrome, Edge und Firefox](/de/blog/website-blocker-chrome)

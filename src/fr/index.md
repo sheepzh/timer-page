@@ -3,8 +3,8 @@
 layout: home
 
 hero:
-    name: 'Suivi du temps pour le navigateur'
-    text: Voyez où passe vraiment votre temps de navigation
+    name: 'Temps passé sur un site'
+    text: Voyez combien de temps vous passez sur chaque site
     tagline: Gratuite et open source. Sans compte, vos données restent sur votre appareil. Chrome, Edge et Firefox.
     actions:
         - theme: brand
