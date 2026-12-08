@@ -43,6 +43,8 @@ That's exactly the gap a dedicated extension fills: it lives *inside* the browse
 
 Install it, and every focused website accumulates time with second-level precision from then on. You can then act on the numbers with [website time limits](/en/guide/basic/limit) in the same extension; no second tool needed.
 
+If you want to weigh the options before installing, the [time tracking Chrome extensions](/en/blog/best-time-tracking-chrome-extensions-2026) roundup compares six of them and marks which are free.
+
 ## Common follow-up questions
 
 **Does this slow the browser down?** No. The extension is lightweight (around 1 MB) and only records which tab is focused; it does not inspect page content.
