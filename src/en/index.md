@@ -3,7 +3,7 @@
 layout: home
 title: Website Time Tracker for Chrome, Edge and Firefox
 titleTemplate: false
-description: Track time on every website in Chrome, Edge or Firefox. Free and open source, with local reports, daily limits and per-visit controls.
+description: Track time on every website in Chrome, Edge or Firefox. Free, open source, no account, data stays local. Daily limits and an optional data password.
 
 hero:
     name: 'Time Tracker for Browser'
