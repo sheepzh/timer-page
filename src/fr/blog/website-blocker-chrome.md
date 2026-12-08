@@ -86,6 +86,7 @@ Toutes les données restent dans le stockage local de votre navigateur, sans com
 
 ## À lire ensuite
 
+- [Minuteur Pomodoro : extension Chrome, Edge et Firefox](/fr/blog/pomodoro-timer-extension) — les mêmes sites fermés, mais seulement pendant les blocs de focus
 - [Définir des limites de temps](/fr/guide/basic/limit) — la référence complète des règles
 - [Mesurer le temps par site](/fr/guide/basic/stat) — comment le temps passé sur un site est enregistré
 - [Analyser les habitudes de navigation](/fr/guide/basic/analysis) — les rapports pour choisir le nombre de la limite
